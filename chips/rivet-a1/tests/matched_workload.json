@@ -1,0 +1,22 @@
+{
+  "schema": "rivet-a1-matched-aes128/v1",
+  "block_bytes": 16,
+  "byte_order": "Printed byte order (first byte is bits 127:120 of an RTL block).",
+  "generated_input": "SHAKE256 of the UTF-8 input_seed, truncated to block_count * 16 bytes.",
+  "key_modes": {
+    "cached": "Install this job's key and direction once before warmup and timing.",
+    "rekey": "Install this job's key and direction inside every measured job."
+  },
+  "jobs": [
+    {"id": "zero_encrypt", "direction": "encrypt", "key_mode": "cached", "block_count": 1, "key_hex": "00000000000000000000000000000000", "input_hex": "00000000000000000000000000000000", "known_output_hex": "66e94bd4ef8a2c3b884cfa59ca342b2e"},
+    {"id": "zero_decrypt", "direction": "decrypt", "key_mode": "cached", "block_count": 1, "key_hex": "00000000000000000000000000000000", "input_hex": "66e94bd4ef8a2c3b884cfa59ca342b2e", "known_output_hex": "00000000000000000000000000000000"},
+    {"id": "fips_encrypt", "direction": "encrypt", "key_mode": "rekey", "block_count": 1, "key_hex": "000102030405060708090a0b0c0d0e0f", "input_hex": "00112233445566778899aabbccddeeff", "known_output_hex": "69c4e0d86a7b0430d8cdb78070b4c55a"},
+    {"id": "fips_decrypt", "direction": "decrypt", "key_mode": "rekey", "block_count": 1, "key_hex": "000102030405060708090a0b0c0d0e0f", "input_hex": "69c4e0d86a7b0430d8cdb78070b4c55a", "known_output_hex": "00112233445566778899aabbccddeeff"},
+    {"id": "one_encrypt", "direction": "encrypt", "key_mode": "cached", "block_count": 1, "key_hex": "f0e2d4c6b8aa9c8e70625446382a1c0e", "input_seed": "Rivet-A1 matched v1/one_encrypt"},
+    {"id": "one_decrypt", "direction": "decrypt", "key_mode": "rekey", "block_count": 1, "key_hex": "fe01dc23ba4598677654abcd1032ef89", "input_seed": "Rivet-A1 matched v1/one_decrypt"},
+    {"id": "four_encrypt", "direction": "encrypt", "key_mode": "rekey", "block_count": 4, "key_hex": "14d15826e4de3ddaed62d758440ee2b1", "input_seed": "Rivet-A1 matched v1/four_encrypt"},
+    {"id": "four_decrypt", "direction": "decrypt", "key_mode": "cached", "block_count": 4, "key_hex": "d73484c833c1fd7d51a9b5b13a92b82e", "input_seed": "Rivet-A1 matched v1/four_decrypt"},
+    {"id": "batch_encrypt", "direction": "encrypt", "key_mode": "cached", "block_count": 64, "key_hex": "2e8ad72febb13ffe0f45c1dee22a3330", "input_seed": "Rivet-A1 matched v1/batch_encrypt"},
+    {"id": "batch_decrypt", "direction": "decrypt", "key_mode": "rekey", "block_count": 64, "key_hex": "1a94cb02be366145318a779e52518cf8", "input_seed": "Rivet-A1 matched v1/batch_decrypt"}
+  ]
+}
