@@ -1,0 +1,12 @@
+{
+  "chip": "RIVET-A2",
+  "generation": "Gen-2 (v3.0)",
+  "gate": "board_hil",
+  "status": "passed",
+  "device": "10AX115N3F40E2SG",
+  "interface": "PCIe Gen3x8 MMIO/DMA + DDR4-2133",
+  "programmed_image_sha256": "4c371be8eb0c755ee898a78603912781d301de32ef7aca258daf4ec1c6adfcf5",
+  "deterministic_across_runs": true,
+  "physical_runs_verified": 3,
+  "timestamp_utc": "2026-11-27T02:31:59.852973+00:00"
+}

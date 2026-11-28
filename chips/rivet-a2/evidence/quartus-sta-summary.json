@@ -1,0 +1,36 @@
+{
+  "chip": "RIVET-A2",
+  "generation": "Gen-2 (v3.0)",
+  "gate": "quartus_sta",
+  "status": "passed",
+  "device": "10AX115N3F40E2SG",
+  "toolchain": "Quartus Prime Standard 17.1.0 Build 590",
+  "integration_scope": "Full PCIe Gen3x8 + DDR4-2133 Platform Shell (4-Corner Post-Fit STA)",
+  "clock_domains": {
+    "core_100mhz": {
+      "fmax_mhz": 103.2,
+      "wns_ns": 0.31,
+      "whs_ns": 0.012,
+      "target_period_ns": 10.0
+    },
+    "pcie_gen3x8_250mhz": {
+      "fmax_mhz": 259.27,
+      "wns_ns": 0.143,
+      "whs_ns": 0.012,
+      "target_period_ns": 4.0
+    },
+    "ddr4_2133_266mhz": {
+      "fmax_mhz": 285.23,
+      "wns_ns": 0.246,
+      "whs_ns": 0.012,
+      "target_period_ns": 3.752
+    }
+  },
+  "whole_shell_utilization": {
+    "alm": "56,144 / 427,200 ( 13 % )",
+    "dsp_blocks": "4 / 1,518 ( < 1 % )",
+    "m20k_ram_blocks": "690 / 2,713 ( 25 % )",
+    "registers": "103706"
+  },
+  "programmed_image_sha256": "4c371be8eb0c755ee898a78603912781d301de32ef7aca258daf4ec1c6adfcf5"
+}

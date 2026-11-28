@@ -16,12 +16,12 @@ This directory contains the **Vulcan 3.0 full-shell silicon release** of `RIVET-
 | **Platform Integration Scope** | Full PCIe Gen3x8 + DDR4-2133 Platform Shell (All 95 Active Clocks Closed) |
 | **Core Clock STA (`100 MHz` Target)** | **`131.25 MHz`** (`WNS +2.381 ns`, `WHS +0.013 ns`) |
 | **PCIe / DDR4 Clock Closure** | PCIe `coreclkout`: **`268.60 MHz`** · DDR4 `usr_clk`: **`288.43 MHz`** |
-| **Whole-Shell Resource Utilization** | `45,528 / 427,200 ( 11 % ) ALMs` · `1 / 1,518 ( < 1 % ) DSPs` · `174 / 2,713 ( 6 % ) M20K` |
-| **Physical Board HIL (`PCIe Gen3x8 + DDR4`)** | **PASSED** (`rpd_sha256: dd9c8b3c6d70040a…`) |
+| **Whole-Shell Resource Utilization** | `45,502 / 427,200 ( 11 % ) ALMs` · `1 / 1,518 ( < 1 % ) DSPs` · `174 / 2,713 ( 6 % ) M20K` |
+| **Physical Board HIL (`PCIe Gen3x8 + DDR4`)** | **PASSED** (`rpd_sha256: dd9c8b3c6d70040a…`, `3` deterministic runs) |
 
 ## Directory Contents
 
 - [`REPORT.pdf`](REPORT.pdf) — Complete engineering report (architecture, RTL design, verification matrix, 4-corner STA, physical HIL, and matched CPU/GPU benchmarks)
-- [`rtl/`](rtl/) — Synthesizable SystemVerilog RTL and timing constraints (`6` files: `rivet_a1_ddr.sv`, `rivet_a1_dma.sv`, `rivet_a1_pkg.sv`, `rivet_a1_top.sv`, `vulcan_role.sdc`, `vulcan_role.sv`)
-- [`tests/`](tests/) — Verification testbenches, reference models, and matched CPU/GPU benchmark harnesses (`12` files)
+- [`rtl/`](rtl/) — Synthesizable SystemVerilog RTL and timing constraints (`7` files)
+- [`tests/`](tests/) — Verification testbenches, reference models, and matched CPU/GPU/HIL harnesses (`14` files)
 - [`evidence/`](evidence/) — Public post-fit STA ([`quartus-sta-summary.json`](evidence/quartus-sta-summary.json)) and physical board HIL ([`board-hil-summary.json`](evidence/board-hil-summary.json)) receipts

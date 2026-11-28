@@ -1,0 +1,13 @@
+{
+  "schema": "vulcan-longspeak-sources/v1",
+  "sources": [
+    "rtl/rivet_a2_pkg.sv",
+    "rtl/rivet_a2_crc.sv",
+    "rtl/rivet_a2_gcm.sv",
+    "rtl/rivet_a2_lz4.sv",
+    "rtl/rivet_a2_ddr.sv",
+    "rtl/rivet_a2_dma.sv",
+    "rtl/vulcan_role.sv",
+    "rtl/vulcan_role.sdc"
+  ]
+}
